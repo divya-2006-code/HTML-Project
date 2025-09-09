@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tasty Bites - Full Menu & Info</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: mistyrose;
+      color: darkslategray;
+    }
+    .logo {
+      font-family: 'Lobster', cursive;
+      font-size: 2.5rem;
+      color: hotpink;
+      text-align: center;
+      padding: 1rem 0;
+    }
+    .text-rosybrown {
+      color: rosybrown;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">Tasty Bites 🍽️</div>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-danger sticky-top border border-warning border-4">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Tasty Bites</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item mx-2">
+            <a class="nav-link text-info fw-bold" href="#" onclick="showSection('home')">Home</a>
+          </li>
+          <li class="nav-item dropdown mx-2">
+            <a class="nav-link dropdown-toggle text-info fw-bold" href="#" id="menuDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Menu
+            </a>
+            <div class="dropdown-menu" aria-labelledby="menuDropdown">
+              <a class="dropdown-item" href="#" onclick="showSection('breakfast')">Breakfast</a>
+              <a class="dropdown-item" href="#" onclick="showSection('lunch')">Lunch</a>
+              <a class="dropdown-item" href="#" onclick="showSection('snacks')">Snacks</a>
+              <a class="dropdown-item" href="#" onclick="showSection('dinner')">Dinner</a>
+              <a class="dropdown-item" href="#" onclick="showSection('drinks')">Drinks</a>
+              <a class="dropdown-item" href="#" onclick="showSection('desserts')">Desserts</a>
+            </div>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link text-info fw-bold" href="#" onclick="showSection('about')">About Us</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link text-info fw-bold" href="#" onclick="showSection('contact')">Contact</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link text-info fw-bold" href="#" onclick="showSection('queries')">Personal Queries</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="container my-5">
+    <h3 class="text-rosybrown mb-4">Welcome to Tasty Bites!</h3>
+	  <img src="hotel.jpg" alt="hotel "  width = "700px">
+    <p>Enjoy delicious meals from breakfast to dinner, plus refreshing drinks and sweet ice cream. Explore our menu and learn more about us below.</p>
+  </section>
+
+<!-- About Us Section -->
+<section id="about" class="container my-5" style="display:none;">
+  <h3 class="text-rosybrown mb-4">About Us</h3>
+  <p>
+    <strong>Tasty Bites</strong> began with a simple dream: to bring people together through delicious, homemade food. Since our founding in 2020, we have been dedicated to serving meals that are both comforting and flavorful.
+  </p>
+  <p>
+    Our diverse menu is carefully crafted to suit every taste and time of day — from wholesome breakfasts and hearty lunches to satisfying dinners, quick snacks, refreshing drinks, and delightful ice creams. Each dish is prepared with fresh, high-quality ingredients and a whole lot of love.
+  </p>
+  <p>
+    What sets us apart is our commitment to freshness, hygiene, and exceptional customer service. We believe in creating a warm and welcoming atmosphere for everyone — whether you're grabbing a quick bite or dining in with family and friends.
+  </p>
+  <p>
+    At Tasty Bites, food is not just about eating — it's about joy, comfort, and connection. We are more than a restaurant; we are a part of your day, your celebrations, and your memories.
+  </p>
+  <p>
+    Thank you for choosing us. We look forward to continuing to serve you with passion and pride.
+  </p>
+</section>
+
+  <!-- Breakfast Section -->
+  <section id="breakfast" class="container my-5" style="display:none;">
+    <h3 class="text-rosybrown mb-4">Breakfast</h3>
+    <div class="row  g-3">
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="pancakes.jpg" class="card-img-top" alt="Pancakes" >
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Pancakes</h5>
+            <p style="color:DeepPink ;">Fluffy and warm pancakes served with golden maple syrup and fresh butter. Perfect to start your day with a sweet touch.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="omelette.jpg" class="card-img-top" alt="Omelette" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Omelette</h5>
+            <p style="color:Fuchsia  ;"> A classic three-egg omelette cooked to perfection, loaded with your choice of cheese, tomatoes, and herbs for a savory breakfast.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="french toast.jpg" class="card-img-top" alt="Waffles" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">French Toast </h5>
+            <p style="color:DarkRed ;">Bread soaked in egg and milk, then pan-fried.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="fruit bowl.jpg" class="card-img-top" alt="Fruit Bowl" width="200px">
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Fruit Bowl</h5>
+            
+            <p style="color: ForestGreen ;">A refreshing mix of seasonal fruits handpicked for freshness and taste, served chilled for a light and healthy start.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="bagel.jpg" class="card-img-top" alt="Bagel" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Bagel with Cream Cheese</h5>
+            <p style="color: MediumBlue ;">Soft, chewy bagel generously spread with creamy, rich cream cheese — a simple but satisfying breakfast treat.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="smoothie.jpg" class="card-img-top" alt="Smoothie" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Smoothie</h5>
+            <p style="color: Maroon ;" >Our mixed berry smoothie blends fresh strawberries, blueberries, and raspberries with yogurt for a fruity delight.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Lunch Section -->
+  <section id="lunch" class="container my-5" style="display:none;">
+    <h3 class="text-rosybrown mb-4">Lunch</h3>
+    <div class="row  g-3">
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="burger.jpg" class="card-img-top" alt="Burger" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Burger</h5>
+            <p style="color: Chocolate;">Juicy beef patty grilled with fresh lettuce, tomato, and cheese, served with crispy golden fries on the side.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="salad.jpg" class="card-img-top" alt="Salad" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Garden Salad</h5>
+            <p style="color: DarkMagenta;">Crisp mixed greens with cucumber, cherry tomatoes, and carrots, tossed in a light vinaigrette dressing.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="sandwich.jpg" class="card-img-top" alt="Sandwich" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Club Sandwich</h5>
+            <p style="color: GreenYellow;"> Triple-layered sandwich with turkey, bacon, lettuce, tomato, and mayo, served with crunchy chips.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="soup.jpg" class="card-img-top" alt="Soup" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Tomato Soup</h5>
+            <p style="color: LightSeaGreen;">Rich and creamy tomato soup made fresh daily, perfect for a warm and comforting meal.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="pasta.jpg" class="card-img-top" alt="Pasta" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Spaghetti Pasta</h5>
+            <p style="color: PaleVioletRed;">Classic spaghetti tossed in homemade marinara sauce with fresh basil and Parmesan cheese.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Snacks Section -->
+  <section id="snacks" class="container my-5" style="display:none;">
+    <h3 class="text-rosybrown mb-4">Snacks</h3>
+    <div class="row  g-3">
+      <div class="col">
+        <div class="card h-100">
+          <img src="nachos.jpg" class="card-img-top" alt="Nachos" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Nachos</h5>
+            <p style="color: Teal;">Crunchy corn chips topped with melted cheese, jalapenos, and salsa for a zesty snack.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="springrolls.jpg" class="card-img-top" alt="Spring Rolls" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Spring Rolls</h5>
+            <p style="color: OrangeRed;">Lightly fried vegetable spring rolls served with sweet chili dipping sauce.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="mozzarella.jpg" class="card-img-top" alt="Mozzarella Sticks" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Mozzarella Sticks</h5>
+            <p style="color: Indigo  ;">Crispy fried mozzarella sticks served with marinara sauce for dipping.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="fries.jpg" class="card-img-top" alt="French Fries" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">French Fries</h5>
+            <p style="color: SpringGreen ;">Classic golden fries, lightly salted, perfect on their own or with ketchup.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="samosa.jpg" class="card-img-top" alt="Samosa" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Samosa</h5>
+            <p style="color: CadetBlue;">Spiced potato and pea filled crispy pastry, served hot with tamarind chutney.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="onionrings.jpg" class="card-img-top" alt="Onion Rings" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Onion Rings</h5>
+            <p style="color: DarkGoldenRod;">Crispy battered onion rings fried golden brown, great as a crunchy snack.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dinner Section -->
+  <section id="dinner" class="container my-5" style="display:none;">
+    <h3 class="text-rosybrown mb-4">Dinner</h3>
+    <div class="row  g-3">
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="steak.jpg" class="card-img-top" alt="Steak" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Grilled Ribeye Steak</h5>
+            <p style="color: GoldenRod;">Juicy ribeye steak grilled to your liking, served with garlic mashed potatoes and steamed veggies.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="roastchicken.jpg" class="card-img-top" alt="Roast Chicken" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Herb-Roasted Chicken</h5>
+            <p style="color:Lime;">Succulent roast chicken seasoned with fresh herbs, served with roasted root vegetables.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="vegetablecurry.jpg" class="card-img-top" alt="Vegetable Curry" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Vegetable Curry</h5>
+            <p style="color: MediumAquaMarine;">Aromatic curry with seasonal vegetables simmered in coconut milk, served with steamed rice.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="spaghettibolognese.jpg" class="card-img-top" alt="Spaghetti Bolognese" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Spaghetti Bolognese</h5>
+            <p style="color: SeaGreen;">Classic Italian pasta with rich meat sauce made from ground beef, tomatoes, and herbs.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="grilledsalmon.jpg" class="card-img-top" alt="Grilled Salmon" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Grilled Salmon</h5>
+            <p style="color: YellowGreen;">Fresh salmon fillet grilled with lemon butter, served with asparagus and wild rice.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="mushrisotto.jpg" class="card-img-top" alt="Mushroom Risotto" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Mushroom Risotto</h5>
+            <p style="color:RosyBrown;">Creamy Arborio rice cooked with wild mushrooms, parmesan cheese, and fresh herbs.</p>
+          </div>
+        </div>
+      </div>
+
+      
+    </div>
+  </section>
+
+  <!-- Drinks Section -->
+  <section id="drinks" class="container my-5" style="display:none;">
+    <h3 class="text-rosybrown mb-4">Drinks</h3>
+	<div class="row  g-3">
+	 <div class="col">
+        <div class="card h-100">
+          <img src="coffee.jpg" class="card-img-top" alt="coffee" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Coffee</h5>
+            <p style="color: IndianRed;"> Rich and freshly brewed, available in espresso, latte, or cappuccino style.</p>
+          </div>
+        </div>
+      </div>
+	  
+	  <div class="col">
+        <div class="card h-100">
+          <img src="tea.jpg" class="card-img-top" alt="tea" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Tea</h5>
+            <p style="color: SandyBrown;"> Choose from green, black, or herbal blends served hot or iced.</p>
+          </div>
+        </div>
+      </div>
+	  
+	  <div class="col">
+        <div class="card h-100">
+          <img src="juice.jpg" class="card-img-top" alt="fresh drink" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Fresh Juices</h5>
+            <p style="color: OliveDrab;"> Orange, apple, carrot, or mixed tropical fruit juices, squeezed fresh daily.</p>
+          </div>
+        </div>
+      </div>
+	  
+	   <div class="col">
+        <div class="card h-100">
+          <img src="soda.jpg" class="card-img-top" alt="soda drink" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Sodas</h5>
+            <p style="color: CornflowerBlue;"> Classic cola, lemon-lime, or ginger ale served chilled.</p>
+          </div>
+        </div>
+      </div>
+	  
+	  <div class="col">
+        <div class="card h-100">
+          <img src="milkshake.jpg" class="card-img-top" alt="shake" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Milkshakes</h5>
+            <p srtyle="color: Aquamarine;"> Creamy shakes in chocolate, vanilla, or strawberry flavors.</p>
+          </div>
+        </div>
+      </div>
+	  
+	  <div class="col">
+        <div class="card h-100">
+          <img src="smoothie.jpg" class="card-img-top" alt="smooth" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Smoothies</h5>
+            <p style="color: Chartreuse;"> Blended fresh fruits with yogurt and honey for a healthy treat.</p>
+          </div>
+        </div>
+      </div>
+</div>	
+  </section>
+  
+  <!--Desserts -->
+  <section id="desserts" class="container my-5" style="display:none;">
+    <h3 class="text-rosybrown mb-4">Desserts</h3>
+	<div class="row  g-3">
+	
+	 <div class="col">
+        <div class="card h-100">
+          <img src="vanilla.jpg" class="card-img-top" alt="icecream" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Vanilla Bean</h5>
+            <p style="color: Crimson;">  Classic and creamy with real vanilla bean specks.</p>
+          </div>
+        </div>
+      </div>
+	  
+	   <div class="col">
+        <div class="card h-100">
+          <img src="choco.jpg" class="card-img-top" alt="choco ice" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Chocolate Fudge</h5>
+            <p style="color: SaddleBrown;">  Rich chocolate ice cream with fudge swirls.</p>
+          </div>
+        </div>
+      </div>
+	  
+	   <div class="col">
+        <div class="card h-100">
+          <img src="strawberry.jpg" class="card-img-top" alt="berry ice" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Strawberry Delight</h5>
+            <p style="color: HotPink"> Sweet strawberry ice cream with fresh berry pieces..</p>
+          </div>
+        </div>
+      </div>
+	  
+	    <div class="col">
+        <div class="card h-100">
+          <img src="mango.jpg" class="card-img-top" alt="mango ice" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Mango Sorbet</h5>
+            <p style="color: LightSkyBlue;">Refreshing dairy-free mango sorbet bursting with tropical flavor.</p>
+          </div>
+        </div>
+      </div>
+	  
+	  <div class="col">
+        <div class="card h-100">
+          <img src="mint.jpg" class="card-img-top" alt="mint chip" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Mint Chocolate Chip</h5>
+            <p style="color: MediumPurple;">Cool mint ice cream with dark chocolate chunks.</p>
+          </div>
+        </div>
+      </div>
+	  
+	   <div class="col">
+        <div class="card h-100">
+          <img src="cream.jpg" class="card-img-top" alt="cookie" />
+          <div class="card-body">
+            <h5 style="font-weight: bold;">Cookies & Cream</h5>
+            <p style="color: SlateBlue;">Vanilla ice cream loaded with crunchy chocolate cookie bits.</p>
+          </div>
+        </div>
+      </div>
+	   
+  </div>
+   
+  </section>
+
+  
+
+  <!-- Contact Section -->
+  <section id="contact" class="container my-5" style="display:none;">
+    <h3 class="text-rosybrown mb-4">Contact Us</h3>
+    <p>Phone: +91 12345 67890</p>
+    <p>Email: contact@tastybites.com</p>
+    <p>Address: 123 Food Street, Culinary City, India</p>
+  </section>
+
+  <!-- Personal Queries Section -->
+  <section id="queries" class="container my-5" style="display:none;">
+    <h3 class="text-rosybrown mb-4">Personal Queries</h3>
+    <form>
+      <div class="form-group">
+        <label for="queryNameInput">Name</label>
+        <input type="text" class="form-control" id="queryNameInput" placeholder="Enter your name" />
+      </div>
+      <div class="form-group">
+        <label for="queryEmailInput">Email</label>
+        <input type="email" class="form-control" id="queryEmailInput" placeholder="Enter your email" />
+      </div>
+      <div class="form-group">
+        <label for="queryInput">Query</label>
+        <textarea class="form-control" id="queryInput" rows="4" placeholder="Write your personal query here"></textarea>
+      </div>
+      <button type="submit" class="btn btn-danger">Submit Query</button>
+    </form>
+  </section>
+
+
+  <script>
+ 
+function showSection(sectionId) {
+  const sections = ['home','about','breakfast','lunch',
+                   'snacks','dinner','drinks','desserts',
+                   'contact','queries'];
+  sections.forEach(id => {
+    const section = document.getElementById(id);
+    if (section) {
+      section.style.display = (id === sectionId) ? 'block' : 'none';
+    }
+  });
+}
+
+
+</script>
+
+
+
+</body>
+</html>
